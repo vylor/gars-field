@@ -14,7 +14,7 @@ Each cell is identified by a four-character designation. (ex. GD1A)
 The first two characters are GD to designate that it is using the
 giant extended degree system.
 
-The next character designate a 60-degree wide longitudinal band.
+The next character designates a 60-degree wide longitudinal band.
 Beginning with the 180-degree meridian and proceeding eastward,
 the bands are numbered from 1 to 6, so that 180 E to 120 W is band 1;
 120 W to 60 W is band 2; and so on.
